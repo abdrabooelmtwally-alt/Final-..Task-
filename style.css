@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f4f1ef;
+  color: #333;
+  line-height: 1.9;
+}
+
+.top {
+  background: #654b4d;
+  color: white;
+  text-align: center;
+  padding: 28px 16px;
+}
+
+.student {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+h1 {
+  margin: 8px 0;
+  font-size: 30px;
+}
+
+.subtitle {
+  margin: 0;
+  color: #f4e9e8;
+}
+
+main {
+  width: min(900px, 92%);
+  margin: 28px auto;
+}
+
+.card {
+  background: white;
+  margin-bottom: 18px;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+h2 {
+  color: #765456;
+  margin-top: 0;
+  font-size: 22px;
+}
+
+p, li {
+  font-size: 17px;
+}
+
+ul {
+  padding-right: 24px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 18px;
+  margin: 5px;
+  background: #765456;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #50393b;
+}
+
+button.secondary {
+  background: #397b83;
+}
+
+button.secondary:hover {
+  background: #285b62;
+}
+
+footer {
+  text-align: center;
+  background: #654b4d;
+  color: white;
+  padding: 14px;
+}
+
+footer p {
+  margin: 4px;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 24px; }
+  .card { padding: 16px; }
+  p, li { font-size: 16px; }
+}
+
+body.alternate-background {
+  background: #e8f2f1;
+}
